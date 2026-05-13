@@ -6,6 +6,7 @@ export default {
     orders: 'Orders',
     finance: 'Finance',
     demandForecast: 'Demand Forecast',
+    restocking: 'Restocking',
     companyName: 'Catalyst Components',
     subtitle: 'Inventory Management System'
   },
@@ -188,6 +189,45 @@ export default {
     }
   },
 
+  // Restocking
+  restocking: {
+    title: 'Restocking',
+    description: 'AI-powered restocking recommendations based on demand forecasts',
+    budgetSlider: 'Budget',
+    currentBudget: 'Current Budget',
+    totalCost: 'Total Cost',
+    remainingBudget: 'Remaining Budget',
+    placeOrder: 'Place Order',
+    confirmMessage: 'Are you sure you want to place this restocking order?',
+    orderSuccess: 'Restocking order submitted successfully!',
+    noRecommendations: 'No restocking recommendations available',
+    table: {
+      sku: 'SKU',
+      itemName: 'Item Name',
+      currentStock: 'Current Stock',
+      forecastedDemand: 'Forecasted Demand',
+      deficit: 'Deficit',
+      needScore: 'Need Score',
+      unitCost: 'Unit Cost',
+      quantity: 'Qty',
+      lineTotal: 'Line Total',
+      trend: 'Trend',
+      warehouse: 'Warehouse'
+    },
+    submittedOrders: {
+      title: 'Submitted Restocking Orders',
+      orderNumber: 'Order Number',
+      submittedDate: 'Submitted Date',
+      itemsCount: 'Items',
+      totalCost: 'Total Cost',
+      expectedDelivery: 'Expected Delivery',
+      leadTime: 'Lead Time',
+      status: 'Status',
+      days: 'days',
+      noOrders: 'No restocking orders submitted yet'
+    }
+  },
+
   // Filters
   filters: {
     timePeriod: 'Time Period',
@@ -206,7 +246,8 @@ export default {
     backordered: 'Backordered',
     inStock: 'In Stock',
     lowStock: 'Low Stock',
-    adequate: 'Adequate'
+    adequate: 'Adequate',
+    submitted: 'Submitted'
   },
 
   // Trends
